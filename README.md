@@ -2,7 +2,7 @@
 
 **Mathematics Graduate | Data Analytics & Business Operations**
 
-[**View Latest CV (PDF)**](./CV_Alfaruqi_Ramzan_update.pdf) · [Download CV](https://raw.githubusercontent.com/Alfaruqi-Ramzan/CV/main/CV_Alfaruqi_Ramzan_update.pdf) · [LinkedIn](https://www.linkedin.com/in/alfaruqiramzan)
+[**View CV (PDF)**](./CV_Alfaruqi_Ramzan.pdf) · [Download CV](https://raw.githubusercontent.com/Alfaruqi-Ramzan/CV/main/CV_Alfaruqi_Ramzan.pdf) · [LinkedIn](https://www.linkedin.com/in/alfaruqiramzan)
 
 ## About me
 
@@ -46,4 +46,4 @@ Analyzed retail sales and profitability across product sub-categories, U.S. stat
 - [GitHub](https://github.com/Alfaruqi-Ramzan)
 - [Portfolio](https://github.com/Alfaruqi-Ramzan/Portfolio)
 
-For complete work history, education, and contact details, please refer to the [latest CV PDF](./CV_Alfaruqi_Ramzan_update.pdf).
+For complete work history, education, and contact details, please refer to the [CV PDF](./CV_Alfaruqi_Ramzan.pdf).
